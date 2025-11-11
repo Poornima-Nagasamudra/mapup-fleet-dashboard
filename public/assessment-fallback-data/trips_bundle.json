@@ -1,0 +1,39 @@
+[
+  {
+    "event_id": "evt_001",
+    "event_type": "trip_started",
+    "timestamp": "2025-11-03T10:00:00.000Z",
+    "vehicle_id": "VH_123",
+    "trip_id": "trip_20251103_100000",
+    "planned_distance_km": 142.5,
+    "estimated_duration_hours": 4.5
+  },
+  {
+    "event_id": "evt_004",
+    "event_type": "location_ping",
+    "timestamp": "2025-11-03T10:05:00.000Z",
+    "vehicle_id": "VH_123",
+    "trip_id": "trip_20251103_100000",
+    "distance_travelled_km": 12.5
+  },
+  {
+    "event_id": "evt_010",
+    "event_type": "vehicle_telemetry",
+    "timestamp": "2025-11-03T10:15:42.000Z",
+    "vehicle_id": "VH_123",
+    "trip_id": "trip_20251103_100000",
+    "telemetry": {
+      "fuel_level_percent": 68.5
+    }
+  },
+  {
+    "event_id": "evt_002",
+    "event_type": "trip_completed",
+    "timestamp": "2025-11-03T14:30:00.000Z",
+    "vehicle_id": "VH_123",
+    "trip_id": "trip_20251103_100000",
+    "total_distance_km": 142.5,
+    "duration_minutes": 270,
+    "fuel_consumed_percent": 18.5
+  }
+]
